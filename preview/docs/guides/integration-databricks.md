@@ -26,6 +26,10 @@ When you've set up the Databricks Clean Rooms environment, you establish a trust
 [**GWH__EE or MC for listing update when available. https://www.databricks.com/company/partners/technology?**] 
 -->
 
+:::note
+**Sending audience data to The Trade Desk?** If you onboard data, including first-party, third-party, offline conversions, or optouts from Python or Databricks, the `ttd-data` and `ttd-databricks` SDKs can convert emails and phone numbers to UID2s and send them to The Trade Desk in one call. You can use the UID2 public operator or your own private operator. For details, see [UID2 support in the Data API SDK](https://open.thetradedesk.com/advertiser/docsApp/GuidesAdvertiser/data/doc/DataAPISDK).
+:::
+
 ## Functionality
 
 The following table summarizes the functionality available with the UID2 Databricks integration.
@@ -52,7 +56,7 @@ Here are some key benefits of integrating with Databricks for your UID2 processi
 
 To set up the Databricks integration and process your data, follow these steps:
 
-1. [Create a clean room for UID2 collaboration](#create-clean-room-for-uid2-collaboration).
+1. [Create a clean room for UID2 collaboration](#create-a-clean-room-for-uid2-collaboration).
 1. [Send your Databricks sharing identifier to your UID2 contact](#send-sharing-identifier-to-uid2-contact).
 1. [Add data to the clean room](#add-data-to-the-clean-room).
 1. [Map DII](#map-dii) by running the clean room notebook.

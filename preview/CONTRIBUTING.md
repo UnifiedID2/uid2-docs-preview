@@ -4,10 +4,8 @@ This website is built using [Docusaurus 3](https://docusaurus.io/), a modern sta
 
 ## Requirements
 
-Node.js 24 LTS is required (the `engines` field in `package.json` requires `>=24`). The version is pinned in `.nvmrc`, so `nvm use` selects it.
-
 Current versions of node confirmed working:
-* 24.22.1 (macOS via `nvm`)
+* 20.16.0 (Windows via `nvm for Windows`)
 
 ## Installation
 
